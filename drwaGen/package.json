@@ -1,0 +1,30 @@
+{
+  "name": "drwaGen",
+  "version": "1.0.0",
+  "description": "A drawing application that utilizes AI to enhance user-generated images.",
+  "main": "app/page.tsx",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "next": "^11.1.0",
+    "lucide-react": "^0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.3.5",
+    "@types/react": "^17.0.2",
+    "@types/react-dom": "^17.0.2"
+  },
+  "keywords": [
+    "drawing",
+    "AI",
+    "canvas",
+    "image generation"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
